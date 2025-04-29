@@ -34,6 +34,7 @@ dependencies {
     compileOnly("io.micronaut.openapi:micronaut-openapi-annotations")
     runtimeOnly("ch.qos.logback:logback-classic")
     runtimeOnly("org.mariadb.jdbc:mariadb-java-client")
+    testImplementation("org.mockito:mockito-core:5.15.2")
 }
 
 
@@ -59,6 +60,11 @@ micronaut {
         sharedServer = true
     }
     openapi {
-        // add OpenAPI configuration here
+        client("productsapi", file("src/main/openapi/productsapi-0.1.0.yml")) {
+            apiPackageName = "uk.ac.york.cs.eng2.orders.productsapi.api"
+            modelPackageName = "uk.ac.york.cs.eng2.orders.productsapi.model"
+            clientId = "productsapi"
+            useReactive = false
+        }
     }
 }

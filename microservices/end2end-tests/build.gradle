@@ -40,7 +40,18 @@ micronaut {
         annotations("uk.ac.york.eng2.integration.*")
     }
     openapi {
-        // add OpenAPI configuration here
+        client("productsapi", file("src/main/openapi/productsapi-0.1.0.yml")) {
+            apiPackageName = "uk.ac.york.cs.eng2.orders.productsapi.api"
+            modelPackageName = "uk.ac.york.cs.eng2.orders.productsapi.model"
+            clientId = "productsapi"
+            useReactive = false
+        }
+        client("ordersapi", file("src/main/openapi/ordersapi-0.1.0.yml")) {
+            apiPackageName = "uk.ac.york.cs.eng2.orders.ordersapi.api"
+            modelPackageName = "uk.ac.york.cs.eng2.orders.ordersapi.model"
+            clientId = "ordersapi"
+            useReactive = false
+        }
     }
 }
 
