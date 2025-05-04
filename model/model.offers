@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dis:Model xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dis="http://cs.york.ac.uk/eng2/Y3917375/offers">
+  <products name="Chocolate Cake" unitPrice="4.0" category="//@categories.1" tags="//@tags.0"/>
+  <products name="Bakewell Tart" unitPrice="3.0" category="//@categories.1" tags="//@tags.0"/>
+  <products name="Ice Cream" unitPrice="2.0" category="//@categories.2" tags="//@tags.1 //@tags.3"/>
+  <products name="Pizza" unitPrice="5.0" category="//@categories.0" tags="//@tags.3 //@tags.2"/>
+  <categories name="Pizzas"/>
+  <categories name="Cakes"/>
+  <categories name="IceCreames"/>
+  <tags name="cake"/>
+  <tags name="icecream"/>
+  <tags name="pizza"/>
+  <tags name="large"/>
+  <tags name="small"/>
+  <offerRules name="Bakewell10">
+    <conditions xsi:type="dis:MaximumOrderCountCondition" name="Max Order" maxOrders="10"/>
+    <conditions xsi:type="dis:SpecificProductCondition" name="Product" requiredProduct="//@products.1"/>
+    <conditions xsi:type="dis:ProductTagCondition" name="Tag" requiredTag="//@tags.0"/>
+    <conditions xsi:type="dis:DateCondition" name="Date"/>
+    <actions xsi:type="dis:DiscountPercentageAction" name="Discount Percentage" discountPercentage="10.0"/>
+  </offerRules>
+  <offerRules name="PizzaBundle">
+    <conditions xsi:type="dis:SpecificProductCondition" name="Product" requiredProduct="//@products.3" amount="2"/>
+    <conditions xsi:type="dis:SpecificProductCondition" name="Product" requiredProduct="//@products.2" amount="1"/>
+    <conditions xsi:type="dis:ProductTagCondition" name="Tag" requiredTag="//@tags.3"/>
+    <conditions xsi:type="dis:ProductTagCondition" name="Tag" requiredTag="//@tags.2"/>
+    <actions xsi:type="dis:FixedPriceBundleAction" name="Bundle Price" bundledProduct="//@products.3" bundlePrice="10.0"/>
+    <actions xsi:type="dis:FreeProductAction" name="Free Product" freeProduct="//@products.2"/>
+  </offerRules>
+  <offerRules name="PizzaBOGO">
+    <conditions xsi:type="dis:ProductTagCondition" name="Tag" requiredTag="//@tags.2"/>
+    <conditions xsi:type="dis:SpecificProductCondition" name="Product" requiredProduct="//@products.3" amount="2"/>
+    <actions xsi:type="dis:FreeProductAction" name="Free Product" freeProduct="//@products.3"/>
+    <triggers name="No match" targetRule="//@offerRules.1" triggerType="NO_MATCH"/>
+  </offerRules>
+  <offerRules name="ChristmasDiscount">
+    <conditions xsi:type="dis:MinimumOrderPriceCondition" name="Min Order Price" minimumPrice="60.0"/>
+    <conditions xsi:type="dis:DateCondition" name="Date" day="CHRISTMAS"/>
+    <actions xsi:type="dis:DiscountPercentageAction" name="DIscount Percentage" discountPercentage="10.0"/>
+  </offerRules>
+  <offerRules name="ChocolateCakeDeal">
+    <conditions xsi:type="dis:SpecificProductCondition" name="Product" requiredProduct="//@products.0"/>
+    <conditions xsi:type="dis:MinimumOrderPriceCondition" name="Min Order Price" minimumPrice="50.0"/>
+    <actions xsi:type="dis:FixedAmountDiscountAction" name="Discount Fixed" discountAmount="5.0"/>
+    <triggers name="No match" targetRule="//@offerRules.3" triggerType="NO_MATCH"/>
+  </offerRules>
+</dis:Model>

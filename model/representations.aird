@@ -1,4 +1,1341 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<viewpoint:DAnalysis xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description" uid="_3QvSQKjTEe-ffvDz-1cDfg" selectedViews="_cekMEKtLEe-rz-NKq095gA" version="15.4.1.202403191723">
-
-</viewpoint:DAnalysis>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:dis="http://cs.york.ac.uk/eng2/Y3917375/offers" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_ByZb8CdAEfCFQI6IUB-NVQ" selectedViews="_i4NmQCdAEfC9qbtEn2Q40g" version="15.2.0.202303281325">
+    <semanticResources>model.offers</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_i4NmQCdAEfC9qbtEn2Q40g">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_U6fcQCdCEfC9qbtEn2Q40g" name="Rules Example" repPath="#_U6eOICdCEfC9qbtEn2Q40g" changeId="1746288186957">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']"/>
+        <target xmi:type="dis:Model" href="model.offers#/"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_U6eOICdCEfC9qbtEn2Q40g">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_U6gqYCdCEfC9qbtEn2Q40g" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_U6gqYSdCEfC9qbtEn2Q40g" type="Sirius" element="_U6eOICdCEfC9qbtEn2Q40g" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_U6mJ8CdCEfC9qbtEn2Q40g" type="2001" element="_U6hRcCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6mJ8ydCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6mJ9CdCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5nlICdCEfC9qbtEn2Q40g" type="3003" element="_h40T4CdCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5nlISdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5nlIidCEfC9qbtEn2Q40g"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8ooMCdFEfC9qbtEn2Q40g" type="3001" element="_C7h08SdFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8pPQCdFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8pPQSdFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8s5oCdFEfC9qbtEn2Q40g" type="3016" element="_C7jDECdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8s5oSdFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8s5oidFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8ooMSdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8ooMidFEfC9qbtEn2Q40g" x="-78" width="86" height="80"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8rrgCdFEfC9qbtEn2Q40g" type="3001" element="_C7kRMSdFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8sSkCdFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8sSkSdFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8s5oydFEfC9qbtEn2Q40g" type="3016" element="_C7lfUCdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8s5pCdFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8s5pSdFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8rrgSdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8rrgidFEfC9qbtEn2Q40g" x="89" y="88" width="84" height="68"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8sSkidFEfC9qbtEn2Q40g" type="3001" element="_C7lfUidFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8sSlSdFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8sSlidFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8s5pidFEfC9qbtEn2Q40g" type="3016" element="_C7mtcCdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8s5pydFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8s5qCdFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8sSkydFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8sSlCdFEfC9qbtEn2Q40g" x="1" y="88" width="70" height="68"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8sSlydFEfC9qbtEn2Q40g" type="3001" element="_C7mtcidFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8sSmidFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8sSmydFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8tgsCdFEfC9qbtEn2Q40g" type="3016" element="_C7nUgCdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8tgsSdFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8tgsidFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8sSmCdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8sSmSdFEfC9qbtEn2Q40g" x="174" y="5" width="103" height="91"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_rQ4SoCdGEfC9qbtEn2Q40g" type="3001" element="_rQR1uCdGEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_rQ4SoydGEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_rQ4SpCdGEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_rQ45sCdGEfC9qbtEn2Q40g" type="3003" element="_rQR1uSdGEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ45sSdGEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ45sidGEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ4SoSdGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ4SoidGEfC9qbtEn2Q40g" x="56" y="-44" width="113" height="52"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6mJ8SdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6mJ8idCEfC9qbtEn2Q40g" x="349" y="175" width="182" height="96"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6mxACdCEfC9qbtEn2Q40g" type="2001" element="_U6h4gCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6mxAydCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6mxBCdCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5nlIydCEfC9qbtEn2Q40g" type="3003" element="_h40T4idCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5nlJCdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5nlJSdCEfC9qbtEn2Q40g"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8tgsydFEfC9qbtEn2Q40g" type="3001" element="_C7nUgidFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8tgtidFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8tgtydFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8uu0CdFEfC9qbtEn2Q40g" type="3016" element="_C7oioCdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8uu0SdFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8uu0idFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8tgtCdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8tgtSdFEfC9qbtEn2Q40g" x="-54" width="62" height="56"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8tguCdFEfC9qbtEn2Q40g" type="3001" element="_C7oioidFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8tguydFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8tgvCdFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8uu0ydFEfC9qbtEn2Q40g" type="3016" element="_C7pJsCdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8uu1CdFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8uu1SdFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8tguSdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8tguidFEfC9qbtEn2Q40g" x="117" y="89" width="84" height="52"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8tgvSdFEfC9qbtEn2Q40g" type="3001" element="_C7pJsidFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8uHwCdFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8uHwSdFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8uu1idFEfC9qbtEn2Q40g" type="3016" element="_C7qX0CdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8uu1ydFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8uu2CdFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8tgvidFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8tgvydFEfC9qbtEn2Q40g" x="45" y="89" width="71" height="52"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8uHwidFEfC9qbtEn2Q40g" type="3001" element="_C7qX0idFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8uHxSdFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8uHxidFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8uu2SdFEfC9qbtEn2Q40g" type="3016" element="_C7tbICdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8uu2idFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8uu2ydFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8uHwydFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8uHxCdFEfC9qbtEn2Q40g" x="254" y="10" width="62" height="56"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_rQ45sydGEfC9qbtEn2Q40g" type="3001" element="_rQScyCdGEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_rQ5gwCdGEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_rQ5gwSdGEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_rQ6u4CdGEfC9qbtEn2Q40g" type="3003" element="_rQScySdGEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ6u4SdGEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ6u4idGEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ45tCdGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ45tSdGEfC9qbtEn2Q40g" x="9" y="-35" width="95" height="43"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_rQ5gwidGEfC9qbtEn2Q40g" type="3001" element="_rQScyydGEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_rQ6H0CdGEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_rQ6H0SdGEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_rQ7V8CdGEfC9qbtEn2Q40g" type="3003" element="_rQSczCdGEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ7V8SdGEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ7V8idGEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ5gwydGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ5gxCdGEfC9qbtEn2Q40g" x="125" y="-30" width="129" height="38"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6mxASdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6mxAidCEfC9qbtEn2Q40g" x="705" y="175" width="262" height="96"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6mxBSdCEfC9qbtEn2Q40g" type="2001" element="_U6h4gSdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6mxCCdCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6mxCSdCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5nlJidCEfC9qbtEn2Q40g" type="3003" element="_h4068SdCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5nlJydCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5nlKCdCEfC9qbtEn2Q40g"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8uu3CdFEfC9qbtEn2Q40g" type="3001" element="_C7tbIidFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8uu3ydFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8uu4CdFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8vV5SdFEfC9qbtEn2Q40g" type="3016" element="_C7vQUCdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8vV5idFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8vV5ydFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8uu3SdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8uu3idFEfC9qbtEn2Q40g" x="-60" width="68" height="56"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8vV4CdFEfC9qbtEn2Q40g" type="3001" element="_C7vQUidFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8vV4ydFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8vV5CdFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8v88CdFEfC9qbtEn2Q40g" type="3016" element="_C7wecCdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8v88SdFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8v88idFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8vV4SdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8vV4idFEfC9qbtEn2Q40g" y="88" width="108" height="38"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_rQ7V8ydGEfC9qbtEn2Q40g" type="3001" element="_rQSc0idGEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_rQ7V9idGEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_rQ7V9ydGEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_rQ7V-CdGEfC9qbtEn2Q40g" type="3003" element="_rQSc0ydGEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ7V-SdGEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ7V-idGEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ7V9CdGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ7V9SdGEfC9qbtEn2Q40g" x="9" y="-30" width="136" height="38"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ZX5iECdKEfC9qbtEn2Q40g" type="3001" element="_ZXAKMSdKEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_ZX5iEydKEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_ZX5iFCdKEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ZX6JICdKEfC9qbtEn2Q40g" type="3017" element="_ZXDNgCdKEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_ZX6JISdKEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZX6JIidKEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_ZX5iESdKEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZX5iEidKEfC9qbtEn2Q40g" x="110" y="88" width="120" height="58"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6mxBidCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6mxBydCEfC9qbtEn2Q40g" x="1115" y="175" width="231" height="96"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6nYECdCEfC9qbtEn2Q40g" type="2001" element="_U6ifkCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6n_ICdCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6n_ISdCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5nlKSdCEfC9qbtEn2Q40g" type="3003" element="_h4068ydCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5nlKidCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5nlKydCEfC9qbtEn2Q40g"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8v88ydFEfC9qbtEn2Q40g" type="3001" element="_C7wecidFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8v89idFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8v89ydFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8xLECdFEfC9qbtEn2Q40g" type="3016" element="_C7y6sCdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8xLESdFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8xLEidFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8v89CdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8v89SdFEfC9qbtEn2Q40g" x="-80" y="16" width="88" height="65"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8v8-CdFEfC9qbtEn2Q40g" type="3001" element="_C7y6sidFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8wkACdFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8wkASdFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C8xLEydFEfC9qbtEn2Q40g" type="3016" element="_C7zhwCdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C8xLFCdFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8xLFSdFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8v8-SdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8v8-idFEfC9qbtEn2Q40g" x="10" y="89" width="106" height="47"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_rQ79ACdGEfC9qbtEn2Q40g" type="3001" element="_rQTD1CdGEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_rQ79AydGEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_rQ79BCdGEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_rQ79BSdGEfC9qbtEn2Q40g" type="3003" element="_rQTD1SdGEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ79BidGEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ79BydGEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ79ASdGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ79AidGEfC9qbtEn2Q40g" x="125" y="89" width="100" height="42"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6nYESdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6nYEidCEfC9qbtEn2Q40g" x="1185" y="350" width="226" height="97"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6n_IidCEfC9qbtEn2Q40g" type="2001" element="_U6ifkSdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6n_JSdCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6n_JidCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5nlLCdCEfC9qbtEn2Q40g" type="3003" element="_h4069SdCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5nlLSdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5nlLidCEfC9qbtEn2Q40g"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C8yZMCdFEfC9qbtEn2Q40g" type="3001" element="_C70I0CdFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C8zAQCdFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C8zAQSdFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C801cidFEfC9qbtEn2Q40g" type="3016" element="_C72lECdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C801cydFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C801dCdFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C8yZMSdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C8yZMidFEfC9qbtEn2Q40g" x="138" y="15" width="88" height="56"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_C80OYCdFEfC9qbtEn2Q40g" type="3001" element="_C73MISdFEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_C801cCdFEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_C801cSdFEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_C801dSdFEfC9qbtEn2Q40g" type="3016" element="_C74aQCdFEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_C801didFEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C801dydFEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_C80OYSdFEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_C80OYidFEfC9qbtEn2Q40g" x="-104" y="30" width="112" height="51"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_rQ8kECdGEfC9qbtEn2Q40g" type="3001" element="_rQTD2ydGEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_rQ8kEydGEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_rQ8kFCdGEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_rQ9LICdGEfC9qbtEn2Q40g" type="3003" element="_rQTD3CdGEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ9LISdGEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ9LIidGEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_rQ8kESdGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rQ8kEidGEfC9qbtEn2Q40g" x="20" y="78" width="100" height="43"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ZX6JIydKEfC9qbtEn2Q40g" type="3001" element="_ZXFCsydKEfC9qbtEn2Q40g">
+            <children xmi:type="notation:Node" xmi:id="_ZX6JJidKEfC9qbtEn2Q40g" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_ZX6JJydKEfC9qbtEn2Q40g" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ZX6JKCdKEfC9qbtEn2Q40g" type="3017" element="_ZXG34CdKEfC9qbtEn2Q40g">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_ZX6JKSdKEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZX6JKidKEfC9qbtEn2Q40g"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_ZX6JJCdKEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZX6JJSdKEfC9qbtEn2Q40g" x="5" y="-55" width="129" height="63"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6n_IydCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6n_JCdCEfC9qbtEn2Q40g" x="120" y="350" width="146" height="86"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6n_JydCEfC9qbtEn2Q40g" type="2001" element="_U6ifkidCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6n_KidCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6n_KydCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5sdoCdCEfC9qbtEn2Q40g" type="3017" element="_h42wICdCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5sdoSdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5sdoidCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6n_KCdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6n_KSdCEfC9qbtEn2Q40g" x="265" y="555" width="105" height="76"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6omMCdCEfC9qbtEn2Q40g" type="2001" element="_U6ifkydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6omMydCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6omNCdCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5sdoydCEfC9qbtEn2Q40g" type="3017" element="_h42wIidCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5sdpCdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5sdpSdCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6omMSdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6omMidCEfC9qbtEn2Q40g" x="400" y="560" width="85" height="60"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6omNSdCEfC9qbtEn2Q40g" type="2001" element="_U6iflCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6omOCdCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6omOSdCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5sdpidCEfC9qbtEn2Q40g" type="3017" element="_h42wJCdCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5sdpydCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5sdqCdCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6omNidCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6omNydCEfC9qbtEn2Q40g" x="515" y="571" width="100" height="60"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6omOidCEfC9qbtEn2Q40g" type="2001" element="_U6iflSdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6omPSdCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6omPidCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5sdqSdCEfC9qbtEn2Q40g" type="3017" element="_h43XMCdCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5sdqidCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5sdqydCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6omOydCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6omPCdCEfC9qbtEn2Q40g" x="645" y="568" width="100" height="65"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6omPydCEfC9qbtEn2Q40g" type="2001" element="_U6jGoCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6pNQCdCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6pNQSdCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5tEsCdCEfC9qbtEn2Q40g" type="3016" element="_h44lUCdCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5tEsSdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5tEsidCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6omQCdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6omQSdCEfC9qbtEn2Q40g" x="610" y="727" width="70" height="45"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6pNQidCEfC9qbtEn2Q40g" type="2001" element="_U6jGoSdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6pNRSdCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6pNRidCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5trwCdCEfC9qbtEn2Q40g" type="3016" element="_h44lUidCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5trwSdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5trwidCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6pNQydCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6pNRCdCEfC9qbtEn2Q40g" x="700" y="734" width="100" height="44"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6pNRydCEfC9qbtEn2Q40g" type="2001" element="_U6jGoidCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6pNSidCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6pNSydCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5trwydCEfC9qbtEn2Q40g" type="3016" element="_h45MYSdCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5trxCdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5trxSdCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6pNSCdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6pNSSdCEfC9qbtEn2Q40g" x="820" y="740" width="80" height="32"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6pNTCdCEfC9qbtEn2Q40g" type="2001" element="_U6jGoydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6pNTydCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6pNUCdCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5uS0CdCEfC9qbtEn2Q40g" type="3016" element="_h45MYydCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5uS0SdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5uS0idCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6pNTSdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6pNTidCEfC9qbtEn2Q40g" x="945" y="743" width="85" height="25"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6pNUSdCEfC9qbtEn2Q40g" type="2001" element="_U6jtsCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6pNVCdCEfC9qbtEn2Q40g" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_U6pNVSdCEfC9qbtEn2Q40g" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_h5uS0ydCEfC9qbtEn2Q40g" type="3016" element="_h45MZSdCEfC9qbtEn2Q40g">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_h5uS1CdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h5uS1SdCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6pNUidCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6pNUydCEfC9qbtEn2Q40g" x="1045" y="744" width="86" height="24"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6p0UCdCEfC9qbtEn2Q40g" type="2002" element="_U6jtsSdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6p0UydCEfC9qbtEn2Q40g" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_U6p0VCdCEfC9qbtEn2Q40g" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_U6p0VSdCEfC9qbtEn2Q40g"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_U6p0VidCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6p0USdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6p0UidCEfC9qbtEn2Q40g" x="280" y="765"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6p0VydCEfC9qbtEn2Q40g" type="2002" element="_U6jtsidCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6p0WidCEfC9qbtEn2Q40g" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_U6p0WydCEfC9qbtEn2Q40g" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_U6p0XCdCEfC9qbtEn2Q40g"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_U6p0XSdCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6p0WCdCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6p0WSdCEfC9qbtEn2Q40g" x="370" y="765"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_U6p0XidCEfC9qbtEn2Q40g" type="2002" element="_U6jtsydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_U6p0YSdCEfC9qbtEn2Q40g" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_U6p0YidCEfC9qbtEn2Q40g" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_U6p0YydCEfC9qbtEn2Q40g"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_U6p0ZCdCEfC9qbtEn2Q40g"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_U6p0XydCEfC9qbtEn2Q40g" fontName="Segoe UI"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U6p0YCdCEfC9qbtEn2Q40g" x="455" y="765"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_U6gqYidCEfC9qbtEn2Q40g"/>
+        <edges xmi:type="notation:Edge" xmi:id="_7N_2oCdGEfC9qbtEn2Q40g" type="4001" element="_7NFQoCdGEfC9qbtEn2Q40g" source="_U6n_JydCEfC9qbtEn2Q40g" target="_U6omPydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_7OCS4CdGEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OCS4SdGEfC9qbtEn2Q40g" x="-12" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7OHycCdGEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OHycSdGEfC9qbtEn2Q40g" x="4" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7OIZgCdGEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OIZgSdGEfC9qbtEn2Q40g" x="3" y="8"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_7N_2oSdGEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_7N_2oidGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7N_2oydGEfC9qbtEn2Q40g" points="[28, 15, -269, -148]$[280, 154, -17, -9]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7ONSACdGEfC9qbtEn2Q40g" id="(0.7348484848484849,0.23684210526315788)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7ONSASdGEfC9qbtEn2Q40g" id="(0.427437641723356,0.21929824561403508)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_7ON5ECdGEfC9qbtEn2Q40g" type="4001" element="_7NSsACdGEfC9qbtEn2Q40g" source="_U6omMCdCEfC9qbtEn2Q40g" target="_U6omPydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_7ON5FCdGEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7ON5FSdGEfC9qbtEn2Q40g" x="-11" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7ON5FidGEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7ON5FydGEfC9qbtEn2Q40g" x="4" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7ON5GCdGEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7ON5GSdGEfC9qbtEn2Q40g" x="3" y="7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_7ON5ESdGEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_7ON5EidGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7ON5EydGEfC9qbtEn2Q40g" points="[10, 10, -154, -157]$[155, 158, -9, -9]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7ON5GidGEfC9qbtEn2Q40g" id="(0.8845158906134516,0.16447368421052633)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7ON5GydGEfC9qbtEn2Q40g" id="(0.427437641723356,0.21929824561403508)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_7ON5HCdGEfC9qbtEn2Q40g" type="4001" element="_7NTTECdGEfC9qbtEn2Q40g" source="_U6omNSdCEfC9qbtEn2Q40g" target="_U6pNQidCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_7OOgICdGEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OOgISdGEfC9qbtEn2Q40g" x="-11" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7OOgIidGEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OOgIydGEfC9qbtEn2Q40g" x="6" y="8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7OOgJCdGEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OOgJSdGEfC9qbtEn2Q40g" x="6" y="8"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_7ON5HSdGEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_7ON5HidGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7ON5HydGEfC9qbtEn2Q40g" points="[10, 14, -105, -149]$[108, 154, -7, -9]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7OOgJidGEfC9qbtEn2Q40g" id="(0.9,0.16447368421052633)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7OOgJydGEfC9qbtEn2Q40g" id="(0.20107997364089783,0.2232142857142857)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_7OOgKCdGEfC9qbtEn2Q40g" type="4001" element="_7NTTFSdGEfC9qbtEn2Q40g" source="_U6omNSdCEfC9qbtEn2Q40g" target="_U6pNTCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_7OOgLCdGEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OOgLSdGEfC9qbtEn2Q40g" x="-8" y="-12"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7OOgLidGEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OOgLydGEfC9qbtEn2Q40g" x="3" y="8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7OOgMCdGEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OOgMSdGEfC9qbtEn2Q40g" x="2" y="8"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_7OOgKSdGEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_7OOgKidGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7OOgKydGEfC9qbtEn2Q40g" points="[10, 5, -339, -173]$[340, 173, -9, -5]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7OPHMCdGEfC9qbtEn2Q40g" id="(0.9,0.16447368421052633)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7OPHMSdGEfC9qbtEn2Q40g" id="(0.11682242990654207,0.609375)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_7OPHMidGEfC9qbtEn2Q40g" type="4001" element="_7NT6IidGEfC9qbtEn2Q40g" source="_U6omOidCEfC9qbtEn2Q40g" target="_U6pNTCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_7OPHNidGEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OPHNydGEfC9qbtEn2Q40g" x="-8" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7OPHOCdGEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OPHOSdGEfC9qbtEn2Q40g" x="6" y="8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7OPHOidGEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OPHOydGEfC9qbtEn2Q40g" x="5" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_7OPHMydGEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_7OPHNCdGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7OPHNSdGEfC9qbtEn2Q40g" points="[10, 8, -209, -173]$[210, 173, -9, -8]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7OPHPCdGEfC9qbtEn2Q40g" id="(0.9,0.15243902439024393)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7OPHPSdGEfC9qbtEn2Q40g" id="(0.11682242990654207,0.609375)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_7OPHPidGEfC9qbtEn2Q40g" type="4001" element="_7NT6JydGEfC9qbtEn2Q40g" source="_U6omOidCEfC9qbtEn2Q40g" target="_U6pNRydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_7OPuQCdGEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OPuQSdGEfC9qbtEn2Q40g" x="-12" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7OPuQidGEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OPuQydGEfC9qbtEn2Q40g" x="7" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_7OPuRCdGEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_7OPuRSdGEfC9qbtEn2Q40g" x="7" y="6"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_7OPHPydGEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_7OPHQCdGEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_7OPHQSdGEfC9qbtEn2Q40g" points="[10, 18, -84, -155]$[88, 163, -6, -10]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7OPuRidGEfC9qbtEn2Q40g" id="(0.9,0.15243902439024393)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_7OPuRydGEfC9qbtEn2Q40g" id="(0.12376237623762376,0.3125)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_zxi2sCdHEfC9qbtEn2Q40g" type="4001" element="_zwu-YCdHEfC9qbtEn2Q40g" source="_C8rrgCdFEfC9qbtEn2Q40g" target="_U6omMCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_zxi2tCdHEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxi2tSdHEfC9qbtEn2Q40g" x="1" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zxjdwCdHEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxjdwSdHEfC9qbtEn2Q40g" x="-7" y="-2"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zxjdwidHEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxjdwydHEfC9qbtEn2Q40g" x="-7" y="-2"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_zxi2sSdHEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_zxi2sidHEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_zxi2sydHEfC9qbtEn2Q40g" points="[-1, 34, 3, -239]$[-4, 263, 0, -10]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zxjdxCdHEfC9qbtEn2Q40g" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zxjdxSdHEfC9qbtEn2Q40g" id="(0.8845158906134516,0.16447368421052633)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_zxjdxidHEfC9qbtEn2Q40g" type="4001" element="_zwwMgidHEfC9qbtEn2Q40g" source="_C8tgsydFEfC9qbtEn2Q40g" target="_U6omOidCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_zxjdyidHEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxjdyydHEfC9qbtEn2Q40g" x="12" y="4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zxkE0CdHEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxkE0SdHEfC9qbtEn2Q40g" x="-11" y="4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zxkE0idHEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxkE0ydHEfC9qbtEn2Q40g" x="-9" y="2"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_zxjdxydHEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_zxjdyCdHEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_zxjdySdHEfC9qbtEn2Q40g" points="[3, 41, -34, -346]$[36, 378, -1, -9]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zxkE1CdHEfC9qbtEn2Q40g" id="(0.7580645161290323,0.26785714285714285)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zxkE1SdHEfC9qbtEn2Q40g" id="(0.9,0.15243902439024393)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_zxkE1idHEfC9qbtEn2Q40g" type="4001" element="_zwwMhydHEfC9qbtEn2Q40g" source="_C8tguCdFEfC9qbtEn2Q40g" target="_U6omNSdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_zxkE2idHEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxkE2ydHEfC9qbtEn2Q40g" x="5" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zxkE3CdHEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxkE3SdHEfC9qbtEn2Q40g" x="-5" y="3"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zxkE3idHEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxkE3ydHEfC9qbtEn2Q40g" x="-5" y="5"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_zxkE1ydHEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_zxkE2CdHEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_zxkE2SdHEfC9qbtEn2Q40g" points="[106, 37, 231, -265]$[-122, 293, 3, -9]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zxkr4CdHEfC9qbtEn2Q40g" id="(-1.0952380952380953,0.28846153846153844)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zxkr4SdHEfC9qbtEn2Q40g" id="(0.9,0.16447368421052633)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_zxkr4idHEfC9qbtEn2Q40g" type="4001" element="_zwxaoCdHEfC9qbtEn2Q40g" source="_C8vV4CdFEfC9qbtEn2Q40g" target="_U6omOidCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_zxkr5idHEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxkr5ydHEfC9qbtEn2Q40g" x="-16" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zxkr6CdHEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxkr6SdHEfC9qbtEn2Q40g" x="18" y="1"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zxkr6idHEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxkr6ydHEfC9qbtEn2Q40g" x="16" y="4"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_zxkr4ydHEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_zxkr5CdHEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_zxkr5SdHEfC9qbtEn2Q40g" points="[-37, 23, 438, -276]$[-465, 292, 10, -7]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zxkr7CdHEfC9qbtEn2Q40g" id="(0.8796296296296297,0.39473684210526316)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zxkr7SdHEfC9qbtEn2Q40g" id="(0.9,0.15243902439024393)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_zxkr7idHEfC9qbtEn2Q40g" type="4001" element="_zwxapSdHEfC9qbtEn2Q40g" source="_C8yZMCdFEfC9qbtEn2Q40g" target="_U6n_JydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_zxkr8idHEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxkr8ydHEfC9qbtEn2Q40g" x="-11" y="4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zxkr9CdHEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxkr9SdHEfC9qbtEn2Q40g" x="6"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_zxlS8CdHEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zxlS8SdHEfC9qbtEn2Q40g" x="6" y="-1"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_zxkr7ydHEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_zxkr8CdHEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_zxkr8SdHEfC9qbtEn2Q40g" points="[14, 41, -55, -152]$[62, 175, -7, -18]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zxlS8idHEfC9qbtEn2Q40g" id="(0.17045454545454544,0.26785714285714285)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_zxlS8ydHEfC9qbtEn2Q40g" id="(0.7348484848484849,0.23684210526315788)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_MGUCICdIEfC9qbtEn2Q40g" type="4001" element="_MFpTwCdIEfC9qbtEn2Q40g" source="_C8sSkidFEfC9qbtEn2Q40g" target="_U6omPydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_MGUCJCdIEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGUCJSdIEfC9qbtEn2Q40g" x="-23" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MGVQQCdIEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGVQQSdIEfC9qbtEn2Q40g" x="12" y="-5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MGVQQidIEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGVQQydIEfC9qbtEn2Q40g" x="7" y="-6"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_MGUCISdIEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_MGUCIidIEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_MGUCIydIEfC9qbtEn2Q40g" points="[19, 34, -235, -405]$[248, 430, -6, -9]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MGV3UCdIEfC9qbtEn2Q40g" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MGV3USdIEfC9qbtEn2Q40g" id="(0.427437641723356,0.21929824561403508)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_MGV3UidIEfC9qbtEn2Q40g" type="4001" element="_MFp60idIEfC9qbtEn2Q40g" source="_C8tgvSdFEfC9qbtEn2Q40g" target="_U6pNTCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_MGV3VidIEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGV3VydIEfC9qbtEn2Q40g" x="7" y="4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MGV3WCdIEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGV3WSdIEfC9qbtEn2Q40g" x="-17" y="-1"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MGV3WidIEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGV3WydIEfC9qbtEn2Q40g" x="-18" y="-1"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_MGV3UydIEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_MGV3VCdIEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_MGV3VSdIEfC9qbtEn2Q40g" points="[14, 37, -175, -443]$[183, 465, -6, -15]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MGWeYCdIEfC9qbtEn2Q40g" id="(0.2112676056338028,0.28846153846153844)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MGWeYSdIEfC9qbtEn2Q40g" id="(0.11682242990654207,0.609375)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_MGWeYidIEfC9qbtEn2Q40g" type="4001" element="_MFrI8CdIEfC9qbtEn2Q40g" source="_C8uHwidFEfC9qbtEn2Q40g" target="_U6pNRydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_MGXFcCdIEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGXFcSdIEfC9qbtEn2Q40g" x="13" y="6"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MGXsgCdIEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGXsgSdIEfC9qbtEn2Q40g" x="-13" y="3"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MGXsgidIEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGXsgydIEfC9qbtEn2Q40g" x="-12" y="6"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_MGWeYydIEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_MGWeZCdIEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_MGWeZSdIEfC9qbtEn2Q40g" points="[-11, 41, 134, -509]$[-143, 540, 2, -10]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MGYTkCdIEfC9qbtEn2Q40g" id="(0.24193548387096775,0.26785714285714285)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MGYTkSdIEfC9qbtEn2Q40g" id="(0.12376237623762376,0.3125)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_MGYTkidIEfC9qbtEn2Q40g" type="4001" element="_MFrI9SdIEfC9qbtEn2Q40g" source="_C8uu3CdFEfC9qbtEn2Q40g" target="_U6pNRydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_MGY6oCdIEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGY6oSdIEfC9qbtEn2Q40g" x="-16" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MGY6oidIEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGY6oydIEfC9qbtEn2Q40g" x="11" y="1"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_MGY6pCdIEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MGY6pSdIEfC9qbtEn2Q40g" x="11" y="4"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_MGYTkydIEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_MGYTlCdIEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_MGYTlSdIEfC9qbtEn2Q40g" points="[-8, 15, 271, -519]$[-274, 524, 5, -10]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MGY6pidIEfC9qbtEn2Q40g" id="(0.7794117647058824,0.7321428571428571)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_MGY6pydIEfC9qbtEn2Q40g" id="(0.12376237623762376,0.3125)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_neyPICdIEfC9qbtEn2Q40g" type="4001" element="_neFrkCdIEfC9qbtEn2Q40g" source="_U6n_JydCEfC9qbtEn2Q40g" target="_U6p0VydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_ney2MCdIEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ney2MSdIEfC9qbtEn2Q40g" x="-19" y="-7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ney2MidIEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ney2MydIEfC9qbtEn2Q40g" x="11" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ney2NCdIEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ney2NSdIEfC9qbtEn2Q40g" x="9" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_neyPISdIEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_neyPIidIEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_neyPIydIEfC9qbtEn2Q40g" points="[15, 58, -44, -156]$[52, 192, -7, -22]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_nezdQCdIEfC9qbtEn2Q40g" id="(0.7348484848484849,0.23684210526315788)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_nezdQSdIEfC9qbtEn2Q40g" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_nezdQidIEfC9qbtEn2Q40g" type="4001" element="_neFrlSdIEfC9qbtEn2Q40g" source="_U6omMCdCEfC9qbtEn2Q40g" target="_U6p0VydCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_nezdRidIEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nezdRydIEfC9qbtEn2Q40g" x="-22" y="-5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_nezdSCdIEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nezdSSdIEfC9qbtEn2Q40g" x="19" y="6"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_nezdSidIEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nezdSydIEfC9qbtEn2Q40g" x="18" y="7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_nezdQydIEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_nezdRCdIEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_nezdRSdIEfC9qbtEn2Q40g" points="[-16, 46, 59, -171]$[-68, 195, 7, -22]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ne0EUCdIEfC9qbtEn2Q40g" id="(0.8845158906134516,0.16447368421052633)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ne0EUSdIEfC9qbtEn2Q40g" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_ne0EUidIEfC9qbtEn2Q40g" type="4001" element="_neGSpCdIEfC9qbtEn2Q40g" source="_U6omNSdCEfC9qbtEn2Q40g" target="_U6p0XidCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_ne0EVidIEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ne0EVydIEfC9qbtEn2Q40g" x="-21" y="-4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ne0EWCdIEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ne0EWSdIEfC9qbtEn2Q40g" x="15" y="6"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ne0EWidIEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ne0EWydIEfC9qbtEn2Q40g" x="22" y="6"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ne0EUydIEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ne0EVCdIEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ne0EVSdIEfC9qbtEn2Q40g" points="[-25, 51, 75, -156]$[-90, 185, 10, -22]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ne0EXCdIEfC9qbtEn2Q40g" id="(0.9,0.16447368421052633)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ne0EXSdIEfC9qbtEn2Q40g" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_ne0EXidIEfC9qbtEn2Q40g" type="4001" element="_neG5sCdIEfC9qbtEn2Q40g" source="_U6omOidCEfC9qbtEn2Q40g" target="_U6p0UCdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_ne0EYidIEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ne0EYydIEfC9qbtEn2Q40g" x="-13" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ne0EZCdIEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ne0EZSdIEfC9qbtEn2Q40g" x="17" y="-4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ne0EZidIEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ne0EZydIEfC9qbtEn2Q40g" x="13" y="-4"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_ne0EXydIEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ne0EYCdIEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ne0EYSdIEfC9qbtEn2Q40g" points="[-90, 44, 334, -166]$[-392, 194, 32, -16]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ne1ScCdIEfC9qbtEn2Q40g" id="(0.9,0.15243902439024393)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ne1ScSdIEfC9qbtEn2Q40g" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_mJiBgCdKEfC9qbtEn2Q40g" type="4001" element="_mI4hcidKEfC9qbtEn2Q40g" source="_ZX5iECdKEfC9qbtEn2Q40g" target="_U6mxACdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_mJiokydKEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mJiolCdKEfC9qbtEn2Q40g" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_mJiolSdKEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mJiolidKEfC9qbtEn2Q40g" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_mJiolydKEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mJiomCdKEfC9qbtEn2Q40g" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_mJiokCdKEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_mJiokSdKEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_mJiokidKEfC9qbtEn2Q40g" points="[-60, -10, 389, 59]$[-318, -49, 131, 20]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_mJiomSdKEfC9qbtEn2Q40g" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_mJiomidKEfC9qbtEn2Q40g" id="(0.5,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_mJiomydKEfC9qbtEn2Q40g" type="4001" element="_mI5IVCdKEfC9qbtEn2Q40g" source="_ZX6JIydKEfC9qbtEn2Q40g" target="_U6nYECdCEfC9qbtEn2Q40g">
+          <children xmi:type="notation:Node" xmi:id="_mJjPoCdKEfC9qbtEn2Q40g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mJjPoSdKEfC9qbtEn2Q40g" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_mJjPoidKEfC9qbtEn2Q40g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mJjPoydKEfC9qbtEn2Q40g" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_mJjPpCdKEfC9qbtEn2Q40g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mJjPpSdKEfC9qbtEn2Q40g" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_mJionCdKEfC9qbtEn2Q40g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_mJionSdKEfC9qbtEn2Q40g" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_mJionidKEfC9qbtEn2Q40g" points="[0, 0, -1140, -55]$[1140, 55, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_mJjPpidKEfC9qbtEn2Q40g" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_mJjPpydKEfC9qbtEn2Q40g" id="(0.5,0.5)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_U6li4CdCEfC9qbtEn2Q40g" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_U6li4SdCEfC9qbtEn2Q40g"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6hRcCdCEfC9qbtEn2Q40g" name="Bakewell10" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:OfferRule" href="model.offers#//@offerRules.0"/>
+      <semanticElements xmi:type="dis:OfferRule" href="model.offers#//@offerRules.0"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7h08SdFEfC9qbtEn2Q40g" name="Max Order" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:MaximumOrderCountCondition" href="model.offers#//@offerRules.0/@conditions.0"/>
+        <semanticElements xmi:type="dis:MaximumOrderCountCondition" href="model.offers#//@offerRules.0/@conditions.0"/>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7jDECdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7kRMSdFEfC9qbtEn2Q40g" name="Product" outgoingEdges="_zwu-YCdHEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.0/@conditions.1"/>
+        <semanticElements xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.0/@conditions.1"/>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7lfUCdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7lfUidFEfC9qbtEn2Q40g" name="Tag" outgoingEdges="_MFpTwCdIEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.0/@conditions.2"/>
+        <semanticElements xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.0/@conditions.2"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7mtcCdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7mtcidFEfC9qbtEn2Q40g" name="Date" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:DateCondition" href="model.offers#//@offerRules.0/@conditions.3"/>
+        <semanticElements xmi:type="dis:DateCondition" href="model.offers#//@offerRules.0/@conditions.3"/>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7nUgCdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_rQR1uCdGEfC9qbtEn2Q40g" name="Discount Percentage" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:DiscountPercentageAction" href="model.offers#//@offerRules.0/@actions.0"/>
+        <semanticElements xmi:type="dis:DiscountPercentageAction" href="model.offers#//@offerRules.0/@actions.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_rQR1uSdGEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="255,245,181">
+          <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_h40T4CdCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="138,226,52">
+        <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6h4gCdCEfC9qbtEn2Q40g" name="PizzaBundle" incomingEdges="_mI4hcidKEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:OfferRule" href="model.offers#//@offerRules.1"/>
+      <semanticElements xmi:type="dis:OfferRule" href="model.offers#//@offerRules.1"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7nUgidFEfC9qbtEn2Q40g" name="Product" outgoingEdges="_zwwMgidHEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.1/@conditions.0"/>
+        <semanticElements xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.1/@conditions.0"/>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7oioCdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7oioidFEfC9qbtEn2Q40g" name="Product" outgoingEdges="_zwwMhydHEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.1/@conditions.1"/>
+        <semanticElements xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.1/@conditions.1"/>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7pJsCdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7pJsidFEfC9qbtEn2Q40g" name="Tag" outgoingEdges="_MFp60idIEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.1/@conditions.2"/>
+        <semanticElements xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.1/@conditions.2"/>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7qX0CdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7qX0idFEfC9qbtEn2Q40g" name="Tag" outgoingEdges="_MFrI8CdIEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.1/@conditions.3"/>
+        <semanticElements xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.1/@conditions.3"/>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7tbICdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_rQScyCdGEfC9qbtEn2Q40g" name="Bundle Price" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:FixedPriceBundleAction" href="model.offers#//@offerRules.1/@actions.0"/>
+        <semanticElements xmi:type="dis:FixedPriceBundleAction" href="model.offers#//@offerRules.1/@actions.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_rQScySdGEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="255,245,181">
+          <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_rQScyydGEfC9qbtEn2Q40g" name="Free Product" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:FreeProductAction" href="model.offers#//@offerRules.1/@actions.1"/>
+        <semanticElements xmi:type="dis:FreeProductAction" href="model.offers#//@offerRules.1/@actions.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_rQSczCdGEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="255,245,181">
+          <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_h40T4idCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="138,226,52">
+        <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6h4gSdCEfC9qbtEn2Q40g" name="PizzaBOGO" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:OfferRule" href="model.offers#//@offerRules.2"/>
+      <semanticElements xmi:type="dis:OfferRule" href="model.offers#//@offerRules.2"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7tbIidFEfC9qbtEn2Q40g" name="Tag" outgoingEdges="_MFrI9SdIEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.2/@conditions.0"/>
+        <semanticElements xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.2/@conditions.0"/>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7vQUCdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7vQUidFEfC9qbtEn2Q40g" name="Product" outgoingEdges="_zwxaoCdHEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.2/@conditions.1"/>
+        <semanticElements xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.2/@conditions.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7wecCdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_rQSc0idGEfC9qbtEn2Q40g" name="Free Product" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:FreeProductAction" href="model.offers#//@offerRules.2/@actions.0"/>
+        <semanticElements xmi:type="dis:FreeProductAction" href="model.offers#//@offerRules.2/@actions.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_rQSc0ydGEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="255,245,181">
+          <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_ZXAKMSdKEfC9qbtEn2Q40g" name="No match" outgoingEdges="_mI4hcidKEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:RuleTrigger" href="model.offers#//@offerRules.2/@triggers.0"/>
+        <semanticElements xmi:type="dis:RuleTrigger" href="model.offers#//@offerRules.2/@triggers.0"/>
+        <ownedStyle xmi:type="diagram:Lozenge" uid="_ZXDNgCdKEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="194,239,255">
+          <description xmi:type="style:LozengeNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.triggers']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.triggers']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_h4068SdCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="138,226,52">
+        <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6ifkCdCEfC9qbtEn2Q40g" name="ChristmasDiscount" incomingEdges="_mI5IVCdKEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:OfferRule" href="model.offers#//@offerRules.3"/>
+      <semanticElements xmi:type="dis:OfferRule" href="model.offers#//@offerRules.3"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7wecidFEfC9qbtEn2Q40g" name="Min Order Price" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:MinimumOrderPriceCondition" href="model.offers#//@offerRules.3/@conditions.0"/>
+        <semanticElements xmi:type="dis:MinimumOrderPriceCondition" href="model.offers#//@offerRules.3/@conditions.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7y6sCdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C7y6sidFEfC9qbtEn2Q40g" name="Date" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:DateCondition" href="model.offers#//@offerRules.3/@conditions.1"/>
+        <semanticElements xmi:type="dis:DateCondition" href="model.offers#//@offerRules.3/@conditions.1"/>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C7zhwCdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_rQTD1CdGEfC9qbtEn2Q40g" name="DIscount Percentage" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:DiscountPercentageAction" href="model.offers#//@offerRules.3/@actions.0"/>
+        <semanticElements xmi:type="dis:DiscountPercentageAction" href="model.offers#//@offerRules.3/@actions.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Square" uid="_rQTD1SdGEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="255,245,181">
+          <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_h4068ydCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="138,226,52">
+        <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6ifkSdCEfC9qbtEn2Q40g" name="ChocolateCakeDeal" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:OfferRule" href="model.offers#//@offerRules.4"/>
+      <semanticElements xmi:type="dis:OfferRule" href="model.offers#//@offerRules.4"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C70I0CdFEfC9qbtEn2Q40g" name="Product" outgoingEdges="_zwxapSdHEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.4/@conditions.0"/>
+        <semanticElements xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.4/@conditions.0"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C72lECdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_C73MISdFEfC9qbtEn2Q40g" name="Min Order Price" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:MinimumOrderPriceCondition" href="model.offers#//@offerRules.4/@conditions.1"/>
+        <semanticElements xmi:type="dis:MinimumOrderPriceCondition" href="model.offers#//@offerRules.4/@conditions.1"/>
+        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+        <ownedStyle xmi:type="diagram:Ellipse" uid="_C74aQCdFEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="252,233,79">
+          <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.conditions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_rQTD2ydGEfC9qbtEn2Q40g" name="Discount Fixed" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:FixedAmountDiscountAction" href="model.offers#//@offerRules.4/@actions.0"/>
+        <semanticElements xmi:type="dis:FixedAmountDiscountAction" href="model.offers#//@offerRules.4/@actions.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_rQTD3CdGEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="255,245,181">
+          <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.actions']"/>
+      </ownedBorderedNodes>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_ZXFCsydKEfC9qbtEn2Q40g" name="No match" outgoingEdges="_mI5IVCdKEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+        <target xmi:type="dis:RuleTrigger" href="model.offers#//@offerRules.4/@triggers.0"/>
+        <semanticElements xmi:type="dis:RuleTrigger" href="model.offers#//@offerRules.4/@triggers.0"/>
+        <ownedStyle xmi:type="diagram:Lozenge" uid="_ZXG34CdKEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="194,239,255">
+          <description xmi:type="style:LozengeNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.triggers']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@borderedNodeMappings[name='offers.rules.nodes.rule.triggers']"/>
+      </ownedBorderedNodes>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Square" uid="_h4069SdCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="138,226,52">
+        <description xmi:type="style:SquareDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.rule']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6ifkidCEfC9qbtEn2Q40g" name="Chocolate Cake" outgoingEdges="_7NFQoCdGEfC9qbtEn2Q40g _neFrkCdIEfC9qbtEn2Q40g" incomingEdges="_zwxapSdHEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:Product" href="model.offers#//@products.0"/>
+      <semanticElements xmi:type="dis:Product" href="model.offers#//@products.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Lozenge" uid="_h42wICdCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="114,159,207">
+        <description xmi:type="style:LozengeNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.product']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.product']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6ifkydCEfC9qbtEn2Q40g" name="Bakewell Tart" outgoingEdges="_7NSsACdGEfC9qbtEn2Q40g _neFrlSdIEfC9qbtEn2Q40g" incomingEdges="_zwu-YCdHEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:Product" href="model.offers#//@products.1"/>
+      <semanticElements xmi:type="dis:Product" href="model.offers#//@products.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Lozenge" uid="_h42wIidCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="114,159,207">
+        <description xmi:type="style:LozengeNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.product']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.product']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6iflCdCEfC9qbtEn2Q40g" name="Ice Cream" outgoingEdges="_7NTTECdGEfC9qbtEn2Q40g _7NTTFSdGEfC9qbtEn2Q40g _neGSpCdIEfC9qbtEn2Q40g" incomingEdges="_zwwMhydHEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:Product" href="model.offers#//@products.2"/>
+      <semanticElements xmi:type="dis:Product" href="model.offers#//@products.2"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Lozenge" uid="_h42wJCdCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="114,159,207">
+        <description xmi:type="style:LozengeNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.product']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.product']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6iflSdCEfC9qbtEn2Q40g" name="Pizza" outgoingEdges="_7NT6IidGEfC9qbtEn2Q40g _7NT6JydGEfC9qbtEn2Q40g _neG5sCdIEfC9qbtEn2Q40g" incomingEdges="_zwwMgidHEfC9qbtEn2Q40g _zwxaoCdHEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:Product" href="model.offers#//@products.3"/>
+      <semanticElements xmi:type="dis:Product" href="model.offers#//@products.3"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Lozenge" uid="_h43XMCdCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="114,159,207">
+        <description xmi:type="style:LozengeNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.product']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.product']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6jGoCdCEfC9qbtEn2Q40g" name="cake" incomingEdges="_7NFQoCdGEfC9qbtEn2Q40g _7NSsACdGEfC9qbtEn2Q40g _MFpTwCdIEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:Tag" href="model.offers#//@tags.0"/>
+      <semanticElements xmi:type="dis:Tag" href="model.offers#//@tags.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Ellipse" uid="_h44lUCdCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="173,127,168">
+        <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.tag']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.tag']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6jGoSdCEfC9qbtEn2Q40g" name="icecream" incomingEdges="_7NTTECdGEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:Tag" href="model.offers#//@tags.1"/>
+      <semanticElements xmi:type="dis:Tag" href="model.offers#//@tags.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Ellipse" uid="_h44lUidCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="173,127,168">
+        <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.tag']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.tag']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6jGoidCEfC9qbtEn2Q40g" name="pizza" incomingEdges="_7NT6JydGEfC9qbtEn2Q40g _MFrI8CdIEfC9qbtEn2Q40g _MFrI9SdIEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:Tag" href="model.offers#//@tags.2"/>
+      <semanticElements xmi:type="dis:Tag" href="model.offers#//@tags.2"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Ellipse" uid="_h45MYSdCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="173,127,168">
+        <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.tag']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.tag']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6jGoydCEfC9qbtEn2Q40g" name="large" incomingEdges="_7NTTFSdGEfC9qbtEn2Q40g _7NT6IidGEfC9qbtEn2Q40g _MFp60idIEfC9qbtEn2Q40g" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:Tag" href="model.offers#//@tags.3"/>
+      <semanticElements xmi:type="dis:Tag" href="model.offers#//@tags.3"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Ellipse" uid="_h45MYydCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="173,127,168">
+        <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.tag']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.tag']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_U6jtsCdCEfC9qbtEn2Q40g" name="small" width="3" height="3" resizeKind="NSEW">
+      <target xmi:type="dis:Tag" href="model.offers#//@tags.4"/>
+      <semanticElements xmi:type="dis:Tag" href="model.offers#//@tags.4"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:Ellipse" uid="_h45MZSdCEfC9qbtEn2Q40g" labelSize="12" labelPosition="node" color="173,127,168">
+        <description xmi:type="style:EllipseNodeDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.tag']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:NodeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@nodeMappings[name='offers.rules.nodes.tag']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_U6jtsSdCEfC9qbtEn2Q40g" name="Pizzas" incomingEdges="_neG5sCdIEfC9qbtEn2Q40g" childrenPresentation="VerticalStack">
+      <target xmi:type="dis:Category" href="model.offers#//@categories.0"/>
+      <semanticElements xmi:type="dis:Category" href="model.offers#//@categories.0"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_h48PsCdCEfC9qbtEn2Q40g" labelSize="12" borderSize="1" borderSizeComputationExpression="1" backgroundColor="239,41,41" foregroundColor="253,206,137">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@containerMappings[name='offers.rules.containers.category']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@containerMappings[name='offers.rules.containers.category']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_U6jtsidCEfC9qbtEn2Q40g" name="Cakes" incomingEdges="_neFrkCdIEfC9qbtEn2Q40g _neFrlSdIEfC9qbtEn2Q40g" childrenPresentation="VerticalStack">
+      <target xmi:type="dis:Category" href="model.offers#//@categories.1"/>
+      <semanticElements xmi:type="dis:Category" href="model.offers#//@categories.1"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_h482wSdCEfC9qbtEn2Q40g" labelSize="12" borderSize="1" borderSizeComputationExpression="1" backgroundColor="239,41,41" foregroundColor="253,206,137">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@containerMappings[name='offers.rules.containers.category']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@containerMappings[name='offers.rules.containers.category']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_U6jtsydCEfC9qbtEn2Q40g" name="IceCreames" incomingEdges="_neGSpCdIEfC9qbtEn2Q40g" childrenPresentation="VerticalStack">
+      <target xmi:type="dis:Category" href="model.offers#//@categories.2"/>
+      <semanticElements xmi:type="dis:Category" href="model.offers#//@categories.2"/>
+      <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
+      <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
+      <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_h482wydCEfC9qbtEn2Q40g" labelSize="12" borderSize="1" borderSizeComputationExpression="1" backgroundColor="239,41,41" foregroundColor="253,206,137">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@containerMappings[name='offers.rules.containers.category']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@containerMappings[name='offers.rules.containers.category']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7NFQoCdGEfC9qbtEn2Q40g" sourceNode="_U6ifkidCEfC9qbtEn2Q40g" targetNode="_U6jGoCdCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:Product" href="model.offers#//@products.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_7NQPwCdGEfC9qbtEn2Q40g" size="2" strokeColor="252,233,79">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_7NRd4CdGEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7NSsACdGEfC9qbtEn2Q40g" sourceNode="_U6ifkydCEfC9qbtEn2Q40g" targetNode="_U6jGoCdCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:Product" href="model.offers#//@products.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_7NSsASdGEfC9qbtEn2Q40g" size="2" strokeColor="252,233,79">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_7NSsAidGEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7NTTECdGEfC9qbtEn2Q40g" sourceNode="_U6iflCdCEfC9qbtEn2Q40g" targetNode="_U6jGoSdCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:Product" href="model.offers#//@products.2"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_7NTTESdGEfC9qbtEn2Q40g" size="2" strokeColor="252,233,79">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_7NTTEidGEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7NTTFSdGEfC9qbtEn2Q40g" sourceNode="_U6iflCdCEfC9qbtEn2Q40g" targetNode="_U6jGoydCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:Product" href="model.offers#//@products.2"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_7NTTFidGEfC9qbtEn2Q40g" size="2" strokeColor="252,233,79">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_7NTTFydGEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7NT6IidGEfC9qbtEn2Q40g" sourceNode="_U6iflSdCEfC9qbtEn2Q40g" targetNode="_U6jGoydCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:Product" href="model.offers#//@products.3"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_7NT6IydGEfC9qbtEn2Q40g" size="2" strokeColor="252,233,79">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_7NT6JCdGEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7NT6JydGEfC9qbtEn2Q40g" sourceNode="_U6iflSdCEfC9qbtEn2Q40g" targetNode="_U6jGoidCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:Product" href="model.offers#//@products.3"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_7NT6KCdGEfC9qbtEn2Q40g" size="2" strokeColor="252,233,79">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_7NT6KSdGEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_zwu-YCdHEfC9qbtEn2Q40g" sourceNode="_C7kRMSdFEfC9qbtEn2Q40g" targetNode="_U6ifkydCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.0/@conditions.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_zwu-YSdHEfC9qbtEn2Q40g" size="2" strokeColor="114,73,110">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.products']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_zwu-YidHEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.products']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_zwwMgidHEfC9qbtEn2Q40g" sourceNode="_C7nUgidFEfC9qbtEn2Q40g" targetNode="_U6iflSdCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.1/@conditions.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_zwwMgydHEfC9qbtEn2Q40g" size="2" strokeColor="114,73,110">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.products']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_zwwMhCdHEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.products']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_zwwMhydHEfC9qbtEn2Q40g" sourceNode="_C7oioidFEfC9qbtEn2Q40g" targetNode="_U6iflCdCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.1/@conditions.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_zwwMiCdHEfC9qbtEn2Q40g" size="2" strokeColor="114,73,110">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.products']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_zwwMiSdHEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.products']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_zwxaoCdHEfC9qbtEn2Q40g" sourceNode="_C7vQUidFEfC9qbtEn2Q40g" targetNode="_U6iflSdCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.2/@conditions.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_zwxaoSdHEfC9qbtEn2Q40g" size="2" strokeColor="114,73,110">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.products']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_zwxaoidHEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.products']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_zwxapSdHEfC9qbtEn2Q40g" sourceNode="_C70I0CdFEfC9qbtEn2Q40g" targetNode="_U6ifkidCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:SpecificProductCondition" href="model.offers#//@offerRules.4/@conditions.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_zwxapidHEfC9qbtEn2Q40g" size="2" strokeColor="114,73,110">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.products']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_zwxapydHEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.products']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_MFpTwCdIEfC9qbtEn2Q40g" sourceNode="_C7lfUidFEfC9qbtEn2Q40g" targetNode="_U6jGoCdCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.0/@conditions.2"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_MFpTwSdIEfC9qbtEn2Q40g" size="2" strokeColor="194,239,255">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_MFpTwidIEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_MFp60idIEfC9qbtEn2Q40g" sourceNode="_C7pJsidFEfC9qbtEn2Q40g" targetNode="_U6jGoydCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.1/@conditions.2"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_MFqh4CdIEfC9qbtEn2Q40g" size="2" strokeColor="194,239,255">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_MFqh4SdIEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_MFrI8CdIEfC9qbtEn2Q40g" sourceNode="_C7qX0idFEfC9qbtEn2Q40g" targetNode="_U6jGoidCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.1/@conditions.3"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_MFrI8SdIEfC9qbtEn2Q40g" size="2" strokeColor="194,239,255">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_MFrI8idIEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_MFrI9SdIEfC9qbtEn2Q40g" sourceNode="_C7tbIidFEfC9qbtEn2Q40g" targetNode="_U6jGoidCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:ProductTagCondition" href="model.offers#//@offerRules.2/@conditions.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_MFrI9idIEfC9qbtEn2Q40g" size="2" strokeColor="194,239,255">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_MFrI9ydIEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.tags']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_neFrkCdIEfC9qbtEn2Q40g" sourceNode="_U6ifkidCEfC9qbtEn2Q40g" targetNode="_U6jtsidCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:Product" href="model.offers#//@products.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_neFrkSdIEfC9qbtEn2Q40g" size="2" strokeColor="224,133,3">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.products.categories']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_neFrkidIEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.products.categories']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_neFrlSdIEfC9qbtEn2Q40g" sourceNode="_U6ifkydCEfC9qbtEn2Q40g" targetNode="_U6jtsidCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:Product" href="model.offers#//@products.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_neGSoCdIEfC9qbtEn2Q40g" size="2" strokeColor="224,133,3">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.products.categories']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_neGSoSdIEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.products.categories']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_neGSpCdIEfC9qbtEn2Q40g" sourceNode="_U6iflCdCEfC9qbtEn2Q40g" targetNode="_U6jtsydCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:Product" href="model.offers#//@products.2"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_neGSpSdIEfC9qbtEn2Q40g" size="2" strokeColor="224,133,3">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.products.categories']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_neGSpidIEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.products.categories']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_neG5sCdIEfC9qbtEn2Q40g" sourceNode="_U6iflSdCEfC9qbtEn2Q40g" targetNode="_U6jtsSdCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:Product" href="model.offers#//@products.3"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_neG5sSdIEfC9qbtEn2Q40g" size="2" strokeColor="224,133,3">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.products.categories']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_neG5sidIEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.products.categories']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_mI4hcidKEfC9qbtEn2Q40g" sourceNode="_ZXAKMSdKEfC9qbtEn2Q40g" targetNode="_U6h4gCdCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:RuleTrigger" href="model.offers#//@offerRules.2/@triggers.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_mI5IUCdKEfC9qbtEn2Q40g" size="2" strokeColor="246,139,139">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.triggers']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_mI5IUSdKEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.triggers']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_mI5IVCdKEfC9qbtEn2Q40g" sourceNode="_ZXFCsydKEfC9qbtEn2Q40g" targetNode="_U6ifkCdCEfC9qbtEn2Q40g">
+      <target xmi:type="dis:RuleTrigger" href="model.offers#//@offerRules.4/@triggers.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_mI5IVSdKEfC9qbtEn2Q40g" size="2" strokeColor="246,139,139">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.triggers']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_mI5IVidKEfC9qbtEn2Q40g" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer/@edgeMappings[name='offers.rules.edges.conditions.triggers']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_U6eOISdCEfC9qbtEn2Q40g"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/resource/uk.ac.york.cs.eng2.offers.viewpoint/description/offers.odesign#//@ownedViewpoints[name='MyViewpoint']/@ownedRepresentations[name='offers.diagrams.rules']/@defaultLayer"/>
+    <target xmi:type="dis:Model" href="model.offers#/"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>

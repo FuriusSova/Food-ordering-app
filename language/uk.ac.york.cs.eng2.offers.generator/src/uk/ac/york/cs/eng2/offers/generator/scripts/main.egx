@@ -1,3 +1,20 @@
 /*
  * Write your EGX rules here: template paths should be relative to the .egx folder.
  */
+rule RuleEngineToJava 
+  transform m : Model {
+  target : "src_gen/RuleEngine.java"
+  template : "../templates/RuleEngine.egl"
+}
+
+rule OfferRuleToJava 
+  transform r : OfferRule {
+  target : "src_gen/" + r.name + ".java"
+  template : "../templates/OfferRule.egl"
+}
+
+rule OrderSupportClass 
+  transform m : Model {
+  target : "src_gen/Order.java"
+  template : "../templates/Order.egl"
+}

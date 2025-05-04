@@ -1,0 +1,45 @@
+[%
+// Java class implementing the offer rule
+%]
+public class [%= r.name %] {
+
+  public boolean applies(Order order) {
+    [% for (c in r.conditions) { %]
+    if (!([%= renderCondition(c) %])) return false;
+    [% } %]
+    return true;
+  }
+
+  public void apply(Order order) {
+    [% for (a in r.actions) { %]
+    [%= renderAction(a) %]
+    [% } %]
+  }
+}
+
+[%
+// ==== Helper Functions ====
+%]
+
+[% operation renderCondition(c : Condition) : String {
+  if (c.isTypeOf(MinimumOrderPriceCondition)) {
+    return "order.getTotalPrice() >= " + c.minimumPrice;
+  }
+  if (c.isTypeOf(SpecificProductCondition)) {
+    return "order.hasProductQuantity(\"" + c.requiredProduct.name + "\", " + c.amount + ")";
+  }
+  return "true";
+} %]
+
+[% operation renderAction(a : Action) : String {
+  if (a.isTypeOf(DiscountPercentageAction)) {
+    return "order.applyPercentageDiscount(" + a.discountPercentage + ");";
+  }
+  if (a.isTypeOf(FreeProductAction)) {
+    return "order.addFreeProduct(\\\"" + a.freeProduct.name + "\\\");";
+  }
+  if (a.isTypeOf(FixedPriceBundleAction)) {
+    return "order.applyBundlePrice(\"" + a.bundledProduct.name + "\", " + a.bundlePrice + ");";
+  }
+  return "// Unknown action type";
+} %]

@@ -1,3 +1,52 @@
 // Write your EVL validation rules here.
 //
 // To run them, right-click on the Sirius diagram background and select "Validate diagram".
+
+context OfferRule {
+    constraint IsOnlyEntryRule {
+        check: OfferRule.all.select(r | RuleTrigger.all.forAll(t | t.targetRule <> r)).size() > 0
+        message: "There must be exactly one OfferRule with no incoming triggers."
+    }
+}
+
+context OfferRule {
+    constraint NoCycles {
+        check: not self.hasTriggerCycle(Set{})
+        message: "Cycle detected starting from OfferRule '" + self.name + "'."
+    }
+}
+
+operation OfferRule hasTriggerCycle(visited : Set) : Boolean {
+    if (visited.contains(self)) return true;
+    return self.triggers.exists(t | t.targetRule.hasTriggerCycle(visited.including(self)));
+}
+
+context OfferRule {
+    constraint OneTriggerPerType {
+        check:
+            self.triggers.forAll(t1 |
+                self.triggers.select(t2 | t2.triggerType = t1.triggerType).size() <= 1)
+        message: "OfferRule '" + self.name + "' has multiple triggers of the same type."
+    }
+}
+
+context DiscountPercentageAction {
+    constraint ValidRange {
+        check: self.discountPercentage >= 0 and self.discountPercentage <= 100
+        message: "Discount percentage must be between 0 and 100."
+    }
+}
+
+context Product {
+    constraint UniqueProductName {
+        check: Product.all.selectOne(p | p.name = self.name and p <> self).isUndefined()
+        message: "Product name '" + self.name + "' is not unique."
+    }
+}
+
+context MinimumOrderPriceCondition {
+    constraint PositivePrice {
+        check: self.minimumPrice > 0
+        message: "Minimum order amount must be positive."
+    }
+}

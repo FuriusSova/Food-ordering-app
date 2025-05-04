@@ -2,7 +2,7 @@
 //
 // You will need to set the namespaceURI in the uk.ac.york.cs.eng2.offers.evl/plugin.xml to the same URI.
 
-@namespace(uri="http://cs.york.ac.uk/eng2/202425/offers", prefix="dis")
+@namespace(uri="http://cs.york.ac.uk/eng2/Y3917375/offers", prefix="dis")
 package offers;
 
 // Placeholder class to generate some code - replace from here on with your metamodel.
@@ -10,5 +10,95 @@ package offers;
 // You may want to delete the old generated code in src/ before generating code from the .genmodel.
 
 class Model {
-	
+    val Product[*] products;
+    val Category[*] categories;
+    val Tag[*] tags;
+    val OfferRule[*] offerRules;
+}
+
+class Product {
+    attr String name;
+    attr double unitPrice;
+    ref Category category;
+    ref Tag[*] tags;
+}
+
+class Category {
+    attr String name;
+}
+
+class Tag {
+    attr String name;
+}
+
+class OfferRule {
+    attr String name;
+    val Condition[*] conditions;
+    val Action[*] actions;
+    val RuleTrigger[*] triggers;
+}
+
+abstract class Condition {
+	attr String name;
+}
+
+class MinimumOrderPriceCondition extends Condition {
+    attr double minimumPrice;
+}
+
+class MaximumOrderCountCondition extends Condition {
+  	attr int maxOrders;
+}
+
+class ProductTagCondition extends Condition {
+    ref Tag requiredTag;
+}
+
+class SpecificProductCondition extends Condition {
+    ref Product requiredProduct;
+    attr int amount;
+}
+
+class DateCondition extends Condition {
+	attr DateType day;
+}
+
+abstract class Action {
+	attr String name;
+}
+
+class DiscountPercentageAction extends Action {
+    attr double discountPercentage;
+}
+
+class FixedAmountDiscountAction extends Action {
+    attr double discountAmount;
+}
+
+class FixedPriceBundleAction extends Action {
+    ref Product bundledProduct;
+    attr double bundlePrice;
+}
+
+class FreeProductAction extends Action {
+    ref Product freeProduct;
+}
+
+
+class RuleTrigger {
+	attr String name;
+    ref OfferRule targetRule;
+    attr TriggerType triggerType;
+}
+
+
+enum TriggerType {
+    MATCH;
+    NO_MATCH;
+    ALWAYS;
+}
+
+enum DateType {
+	TODAY;
+	CHRISTMAS;
 }

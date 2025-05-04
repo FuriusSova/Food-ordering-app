@@ -1,0 +1,23 @@
+[% var rules = Model.all.first().offerRules; %]
+public class RuleEngine {
+
+  private List<Object> rules = new ArrayList<>();
+
+  public RuleEngine() {
+    [% for (r in rules) { %]
+    rules.add(new [%= r.name %]());
+    [% } %]
+  }
+
+  public void evaluate(Order order) {
+    for (Object obj : rules) {
+      if (obj instanceof [%= rules.first().name %]Rule) {
+        [% for (r in rules) { %]
+        if ((([%= r.name %]Rule)obj).applies(order)) {
+          (([%= r.name %]Rule)obj).apply(order);
+        }
+        [% } %]
+      }
+    }
+  }
+}

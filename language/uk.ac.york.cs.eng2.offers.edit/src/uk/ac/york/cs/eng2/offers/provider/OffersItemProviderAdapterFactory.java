@@ -95,6 +95,328 @@ public class OffersItemProviderAdapterFactory extends OffersAdapterFactory imple
 	}
 
 	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.Product} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected ProductItemProvider productItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.Product}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createProductAdapter() {
+		if (productItemProvider == null) {
+			productItemProvider = new ProductItemProvider(this);
+		}
+
+		return productItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.Category} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected CategoryItemProvider categoryItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.Category}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createCategoryAdapter() {
+		if (categoryItemProvider == null) {
+			categoryItemProvider = new CategoryItemProvider(this);
+		}
+
+		return categoryItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.Tag} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected TagItemProvider tagItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.Tag}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createTagAdapter() {
+		if (tagItemProvider == null) {
+			tagItemProvider = new TagItemProvider(this);
+		}
+
+		return tagItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.OfferRule} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected OfferRuleItemProvider offerRuleItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.OfferRule}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createOfferRuleAdapter() {
+		if (offerRuleItemProvider == null) {
+			offerRuleItemProvider = new OfferRuleItemProvider(this);
+		}
+
+		return offerRuleItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.MinimumOrderPriceCondition} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected MinimumOrderPriceConditionItemProvider minimumOrderPriceConditionItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.MinimumOrderPriceCondition}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createMinimumOrderPriceConditionAdapter() {
+		if (minimumOrderPriceConditionItemProvider == null) {
+			minimumOrderPriceConditionItemProvider = new MinimumOrderPriceConditionItemProvider(this);
+		}
+
+		return minimumOrderPriceConditionItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.MaximumOrderCountCondition} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected MaximumOrderCountConditionItemProvider maximumOrderCountConditionItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.MaximumOrderCountCondition}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createMaximumOrderCountConditionAdapter() {
+		if (maximumOrderCountConditionItemProvider == null) {
+			maximumOrderCountConditionItemProvider = new MaximumOrderCountConditionItemProvider(this);
+		}
+
+		return maximumOrderCountConditionItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.ProductTagCondition} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected ProductTagConditionItemProvider productTagConditionItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.ProductTagCondition}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createProductTagConditionAdapter() {
+		if (productTagConditionItemProvider == null) {
+			productTagConditionItemProvider = new ProductTagConditionItemProvider(this);
+		}
+
+		return productTagConditionItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.SpecificProductCondition} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected SpecificProductConditionItemProvider specificProductConditionItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.SpecificProductCondition}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createSpecificProductConditionAdapter() {
+		if (specificProductConditionItemProvider == null) {
+			specificProductConditionItemProvider = new SpecificProductConditionItemProvider(this);
+		}
+
+		return specificProductConditionItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.DateCondition} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected DateConditionItemProvider dateConditionItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.DateCondition}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createDateConditionAdapter() {
+		if (dateConditionItemProvider == null) {
+			dateConditionItemProvider = new DateConditionItemProvider(this);
+		}
+
+		return dateConditionItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.DiscountPercentageAction} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected DiscountPercentageActionItemProvider discountPercentageActionItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.DiscountPercentageAction}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createDiscountPercentageActionAdapter() {
+		if (discountPercentageActionItemProvider == null) {
+			discountPercentageActionItemProvider = new DiscountPercentageActionItemProvider(this);
+		}
+
+		return discountPercentageActionItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.FixedAmountDiscountAction} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected FixedAmountDiscountActionItemProvider fixedAmountDiscountActionItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.FixedAmountDiscountAction}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createFixedAmountDiscountActionAdapter() {
+		if (fixedAmountDiscountActionItemProvider == null) {
+			fixedAmountDiscountActionItemProvider = new FixedAmountDiscountActionItemProvider(this);
+		}
+
+		return fixedAmountDiscountActionItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.FixedPriceBundleAction} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected FixedPriceBundleActionItemProvider fixedPriceBundleActionItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.FixedPriceBundleAction}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createFixedPriceBundleActionAdapter() {
+		if (fixedPriceBundleActionItemProvider == null) {
+			fixedPriceBundleActionItemProvider = new FixedPriceBundleActionItemProvider(this);
+		}
+
+		return fixedPriceBundleActionItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.FreeProductAction} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected FreeProductActionItemProvider freeProductActionItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.FreeProductAction}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createFreeProductActionAdapter() {
+		if (freeProductActionItemProvider == null) {
+			freeProductActionItemProvider = new FreeProductActionItemProvider(this);
+		}
+
+		return freeProductActionItemProvider;
+	}
+
+	/**
+	 * This keeps track of the one adapter used for all {@link uk.ac.york.cs.eng2.offers.RuleTrigger} instances.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	protected RuleTriggerItemProvider ruleTriggerItemProvider;
+
+	/**
+	 * This creates an adapter for a {@link uk.ac.york.cs.eng2.offers.RuleTrigger}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @generated
+	 */
+	@Override
+	public Adapter createRuleTriggerAdapter() {
+		if (ruleTriggerItemProvider == null) {
+			ruleTriggerItemProvider = new RuleTriggerItemProvider(this);
+		}
+
+		return ruleTriggerItemProvider;
+	}
+
+	/**
 	 * This returns the root adapter factory that contains this factory.
 	 * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
@@ -200,6 +522,20 @@ public class OffersItemProviderAdapterFactory extends OffersAdapterFactory imple
 	@Override
 	public void dispose() {
 		if (modelItemProvider != null) modelItemProvider.dispose();
+		if (productItemProvider != null) productItemProvider.dispose();
+		if (categoryItemProvider != null) categoryItemProvider.dispose();
+		if (tagItemProvider != null) tagItemProvider.dispose();
+		if (offerRuleItemProvider != null) offerRuleItemProvider.dispose();
+		if (minimumOrderPriceConditionItemProvider != null) minimumOrderPriceConditionItemProvider.dispose();
+		if (maximumOrderCountConditionItemProvider != null) maximumOrderCountConditionItemProvider.dispose();
+		if (productTagConditionItemProvider != null) productTagConditionItemProvider.dispose();
+		if (specificProductConditionItemProvider != null) specificProductConditionItemProvider.dispose();
+		if (dateConditionItemProvider != null) dateConditionItemProvider.dispose();
+		if (discountPercentageActionItemProvider != null) discountPercentageActionItemProvider.dispose();
+		if (fixedAmountDiscountActionItemProvider != null) fixedAmountDiscountActionItemProvider.dispose();
+		if (fixedPriceBundleActionItemProvider != null) fixedPriceBundleActionItemProvider.dispose();
+		if (freeProductActionItemProvider != null) freeProductActionItemProvider.dispose();
+		if (ruleTriggerItemProvider != null) ruleTriggerItemProvider.dispose();
 	}
 
 }
