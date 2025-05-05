@@ -40,7 +40,6 @@ public class OrderPlacementTest {
     @Test
     @Order(1)
     void createCustomerAndProducts() {
-        // Create Customer
         CustomerDTO customerDTO = new CustomerDTO();
         customerDTO.setFirstName("Eve");
         customerDTO.setFamilyName("Test");
@@ -50,7 +49,6 @@ public class OrderPlacementTest {
         assertNotNull(createdCustomer.getId());
         customerId = createdCustomer.getId();
 
-        // Create Products
         ProductDTO p1 = new ProductDTO();
         p1.setName("Croissant");
         p1.setUnitPrice(2.5);

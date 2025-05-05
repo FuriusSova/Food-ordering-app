@@ -31,8 +31,8 @@ public class ProductControllerTest {
 
     @BeforeEach
     public void setup() {
-        productRepository.deleteAll();
         ordersByDayRepository.deleteAll();
+        productRepository.deleteAll();
     }
 
     @Test

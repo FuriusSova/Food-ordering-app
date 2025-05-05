@@ -27,8 +27,10 @@ public class ProductController {
 
     @Inject
     ProductRepository productRepository;
+
     @Inject
     TagRepository tagRepository;
+
     @Inject
     OrdersByDayRepository ordersByDayRepository;
 
