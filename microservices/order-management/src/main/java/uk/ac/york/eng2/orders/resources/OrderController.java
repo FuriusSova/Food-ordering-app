@@ -69,8 +69,8 @@ public class OrderController {
         PricingRequestDTO requestDTO = new PricingRequestDTO();
         Map<String, Integer> products = dto.getItems().entrySet().stream()
                 .collect(Collectors.toMap(
-                        entry -> String.valueOf(entry.getKey()), // Convert Long to String
-                        Map.Entry::getValue                      // Keep the same value
+                        entry -> String.valueOf(entry.getKey()),
+                        Map.Entry::getValue
                 ));
         requestDTO.setItems(products);
         PricingResponseDTO pricing = productsApi.calculatePrice(requestDTO);

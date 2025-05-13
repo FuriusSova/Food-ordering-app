@@ -1,13 +1,16 @@
 package uk.ac.york.eng2.orders.resources;
 
 import io.micronaut.http.HttpResponse;
+import io.micronaut.test.annotation.MockBean;
 import io.micronaut.test.extensions.junit5.annotation.MicronautTest;
 import jakarta.inject.Inject;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
+import org.mockito.Mockito;
 import uk.ac.york.cs.eng2.orders.productsapi.api.ProductsApi;
-import uk.ac.york.cs.eng2.orders.productsapi.model.ProductDTO;
+import uk.ac.york.cs.eng2.orders.productsapi.model.PricingRequestDTO;
+import uk.ac.york.cs.eng2.orders.productsapi.model.PricingResponseDTO;
 import uk.ac.york.eng2.orders.domain.Customer;
 import uk.ac.york.eng2.orders.dto.*;
 import uk.ac.york.eng2.orders.repository.CustomerRepository;
@@ -19,6 +22,7 @@ import java.util.List;
 import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.*;
+import static org.mockito.Mockito.when;
 
 @MicronautTest(transactional = false)
 public class OrderControllerTest {
@@ -33,13 +37,9 @@ public class OrderControllerTest {
     private OrderRepository orderRepository;
 
     @Inject
-    private OrderClient orderClient;
-
-    @Inject
-    private ProductsApi productsApi;
+    private OrderController orderController;
 
     private Long testCustomerId;
-    private Long productId1;
 
     @BeforeEach
     public void setup() {
@@ -52,19 +52,11 @@ public class OrderControllerTest {
         customer.setFamilyName("Doe");
         customer.setEmail("john@example.com");
         testCustomerId = customerRepository.save(customer).getId();
-
-        ProductDTO bread = new ProductDTO();
-        bread.setName("Test Bread");
-        bread.setUnitPrice(2.5);
-        bread.setTags(List.of("bakery"));
-
-        ProductDTO savedBread = productsApi.create(bread);
-        productId1 = savedBread.getId();
     }
 
     @Test
     void testListOrders() {
-        List<OrderDTO> orders = orderClient.listOrders();
+        List<OrderDTO> orders = orderController.listAll();
         assertNotNull(orders);
     }
 
@@ -73,12 +65,11 @@ public class OrderControllerTest {
         CreateOrderDTO createOrderDTO = new CreateOrderDTO();
         createOrderDTO.setCustomerId(testCustomerId);
         createOrderDTO.setAddress("Delivery Street 5");
-
         Map<String, Integer> items = new HashMap<>();
-        items.put(String.valueOf(productId1), 2);
+        items.put("1", 1);
         createOrderDTO.setItems(items);
 
-        HttpResponse<OrderDTO> response = orderClient.placeOrder(createOrderDTO);
+        HttpResponse<OrderDTO> response = orderController.placeOrder(createOrderDTO);
         assertEquals(201, response.getStatus().getCode());
         OrderDTO savedOrder = response.body();
         assertNotNull(savedOrder);
@@ -92,16 +83,15 @@ public class OrderControllerTest {
         CreateOrderDTO createOrderDTO = new CreateOrderDTO();
         createOrderDTO.setCustomerId(testCustomerId);
         createOrderDTO.setAddress("Main Street 9");
-
         Map<String, Integer> items = new HashMap<>();
-        items.put(String.valueOf(productId1), 1);
+        items.put("1", 1);
         createOrderDTO.setItems(items);
 
-        HttpResponse<OrderDTO> response = orderClient.placeOrder(createOrderDTO);
+        HttpResponse<OrderDTO> response = orderController.placeOrder(createOrderDTO);
         OrderDTO savedOrder = response.body();
         assertNotNull(savedOrder);
 
-        OrderDTO fetched = orderClient.getOrder(savedOrder.getId());
+        OrderDTO fetched = orderController.getById(savedOrder.getId());
         assertEquals(savedOrder.getId(), fetched.getId());
         assertEquals(savedOrder.getAddress(), fetched.getAddress());
     }
@@ -111,20 +101,37 @@ public class OrderControllerTest {
         CreateOrderDTO createOrderDTO = new CreateOrderDTO();
         createOrderDTO.setCustomerId(testCustomerId);
         createOrderDTO.setAddress("Delete Street 10");
-
         Map<String, Integer> items = new HashMap<>();
-        items.put(String.valueOf(productId1), 1);
+        items.put("1", 1);
         createOrderDTO.setItems(items);
 
-        HttpResponse<OrderDTO> response = orderClient.placeOrder(createOrderDTO);
+        HttpResponse<OrderDTO> response = orderController.placeOrder(createOrderDTO);
         OrderDTO savedOrder = response.body();
         assertNotNull(savedOrder);
 
-        HttpResponse<?> deleteResponse = orderClient.deleteOrder(savedOrder.getId());
+        HttpResponse<?> deleteResponse = orderController.delete(savedOrder.getId());
         assertEquals(204, deleteResponse.getStatus().getCode());
 
-        List<OrderDTO> orders = orderClient.listOrders();
+        List<OrderDTO> orders = orderController.listAll();
         boolean stillExists = orders.stream().anyMatch(o -> o.getId().equals(savedOrder.getId()));
         assertFalse(stillExists);
+    }
+
+    @MockBean(ProductsApi.class)
+    protected ProductsApi mockProductsApi() {
+        ProductsApi mock = Mockito.mock(ProductsApi.class);
+
+        Map<String, Integer> mockItems = new HashMap<>();
+        mockItems.put("1", 1);
+
+        Map<String, Double> unitPrices = new HashMap<>();
+        unitPrices.put("1", 2.5);
+        PricingResponseDTO pricingResponse = new PricingResponseDTO(unitPrices, 5.0);
+
+        PricingRequestDTO validRequest = new PricingRequestDTO();
+        validRequest.setItems(mockItems);
+
+        when(mock.calculatePrice(validRequest)).thenReturn(pricingResponse);
+        return mock;
     }
 }
