@@ -1,0 +1,77 @@
+/**
+ */
+package offers;
+
+import org.eclipse.emf.common.util.EList;
+
+import org.eclipse.emf.ecore.EObject;
+
+/**
+ * <!-- begin-user-doc -->
+ * A representation of the model object '<em><b>Model</b></em>'.
+ * <!-- end-user-doc -->
+ *
+ * <p>
+ * The following features are supported:
+ * </p>
+ * <ul>
+ *   <li>{@link offers.Model#getProducts <em>Products</em>}</li>
+ *   <li>{@link offers.Model#getCategories <em>Categories</em>}</li>
+ *   <li>{@link offers.Model#getTags <em>Tags</em>}</li>
+ *   <li>{@link offers.Model#getOfferRules <em>Offer Rules</em>}</li>
+ * </ul>
+ *
+ * @see offers.OffersPackage#getModel()
+ * @model
+ * @generated
+ */
+public interface Model extends EObject {
+	/**
+	 * Returns the value of the '<em><b>Products</b></em>' containment reference list.
+	 * The list contents are of type {@link offers.Product}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the value of the '<em>Products</em>' containment reference list.
+	 * @see offers.OffersPackage#getModel_Products()
+	 * @model containment="true"
+	 * @generated
+	 */
+	EList<Product> getProducts();
+
+	/**
+	 * Returns the value of the '<em><b>Categories</b></em>' containment reference list.
+	 * The list contents are of type {@link offers.Category}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the value of the '<em>Categories</em>' containment reference list.
+	 * @see offers.OffersPackage#getModel_Categories()
+	 * @model containment="true"
+	 * @generated
+	 */
+	EList<Category> getCategories();
+
+	/**
+	 * Returns the value of the '<em><b>Tags</b></em>' containment reference list.
+	 * The list contents are of type {@link offers.Tag}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the value of the '<em>Tags</em>' containment reference list.
+	 * @see offers.OffersPackage#getModel_Tags()
+	 * @model containment="true"
+	 * @generated
+	 */
+	EList<Tag> getTags();
+
+	/**
+	 * Returns the value of the '<em><b>Offer Rules</b></em>' containment reference list.
+	 * The list contents are of type {@link offers.OfferRule}.
+	 * <!-- begin-user-doc -->
+	 * <!-- end-user-doc -->
+	 * @return the value of the '<em>Offer Rules</em>' containment reference list.
+	 * @see offers.OffersPackage#getModel_OfferRules()
+	 * @model containment="true"
+	 * @generated
+	 */
+	EList<OfferRule> getOfferRules();
+
+} // Model

@@ -5,8 +5,7 @@
     importerID="org.eclipse.emf.importer.ecore" complianceLevel="17.0" copyrightFields="false"
     operationReflection="true" importOrganizing="true">
   <foreignModel>offers.ecore</foreignModel>
-  <genPackages prefix="Offers" basePackage="uk.ac.york.cs.eng2" disposableProviderFactory="true"
-      ecorePackage="offers.ecore#/">
+  <genPackages prefix="Offers" disposableProviderFactory="true" ecorePackage="offers.ecore#/">
     <genEnums typeSafeEnumCompatible="false" ecoreEnum="offers.ecore#//TriggerType">
       <genEnumLiterals ecoreEnumLiteral="offers.ecore#//TriggerType/MATCH"/>
       <genEnumLiterals ecoreEnumLiteral="offers.ecore#//TriggerType/NO_MATCH"/>

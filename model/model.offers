@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<dis:Model xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dis="http://cs.york.ac.uk/eng2/Y3917375/offers">
+<dis:Model xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dis="http://cs.york.ac.uk/eng2/202425/offers">
   <products name="Chocolate Cake" unitPrice="4.0" category="//@categories.1" tags="//@tags.0"/>
   <products name="Bakewell Tart" unitPrice="3.0" category="//@categories.1" tags="//@tags.0"/>
   <products name="Ice Cream" unitPrice="2.0" category="//@categories.2" tags="//@tags.1 //@tags.3"/>
